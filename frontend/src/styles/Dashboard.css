@@ -1,0 +1,94 @@
+/* src/styles/Dashboard.css */
+.dashboard {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  color: black;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f0f0f0;
+  padding: 10px 20px;
+}
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.username {
+  font-weight: 500;
+}
+.logout-btn {
+  background: green;
+  color: white;
+  padding: 5px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Main area */
+.main {
+  display: flex;
+  flex: 1;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #f8f8f8;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sidebar button {
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+}
+.sidebar button.active {
+  background: green;
+  color: white;
+  border-radius: 5px;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+.filter-input {
+  padding: 5px;
+  margin-bottom: 10px;
+}
+.property-list {
+  list-style: none;
+  padding: 0;
+}
+.property-list li {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table, th, td {
+  border: 1px solid #ddd;
+}
+th, td {
+  padding: 8px;
+  text-align: left;
+}
